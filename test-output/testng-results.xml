@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-13T11:09:34 IST" name="Default suite" finished-at="2026-02-13T11:09:44 IST" duration-ms="9813">
+    <groups>
+    </groups>
+    <test started-at="2026-02-13T11:09:34 IST" name="Default test" finished-at="2026-02-13T11:09:44 IST" duration-ms="9813">
+      <class name="testscript.logintest">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:testscript.logintest@7b02881e]" started-at="2026-02-13T11:09:28 IST" name="beforeSuite" finished-at="2026-02-13T11:09:34 IST" duration-ms="6328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="logResult(org.testng.ITestResult)[pri:0, instance:testscript.logintest@7b02881e]" started-at="2026-02-13T11:09:34 IST" name="logResult" finished-at="2026-02-13T11:09:39 IST" duration-ms="5007" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=logintest.logintc001()[pri:0, instance:testscript.logintest@7b02881e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logResult -->
+        <test-method signature="logintc001()[pri:0, instance:testscript.logintest@7b02881e]" started-at="2026-02-13T11:09:39 IST" name="logintc001" finished-at="2026-02-13T11:09:44 IST" duration-ms="4710" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logintc001 -->
+        <test-method is-config="true" signature="close()[pri:0, instance:testscript.logintest@7b02881e]" started-at="2026-02-13T11:09:44 IST" name="close" finished-at="2026-02-13T11:09:45 IST" duration-ms="504" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- testscript.logintest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
